@@ -1,3 +1,2 @@
-# 2015년 4월 1일 회의록
-
- 
+##controller reference 
+https://pixhawk.org/dev/controller_architecture
