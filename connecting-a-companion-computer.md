@@ -1,3 +1,9 @@
+툴체인 환경변수 관련 에러 
+-> src/Firmware/makefiles/toolchain_gnu-arm-eabi.mk 파일에서 절대경로로 수정
+
+
+
+
 
 
 외부와 통신할 때 telem2, serial4 사용가능
